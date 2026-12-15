@@ -34,6 +34,25 @@ python3 cat.py --list
    (    )
 ```
 
+One of the taekwondo cats you might get from `python3 cat.py --random`:
+
+```
+            /\_____/\                .--------------.
+     _     /  >   <  \              (  HI-YAAAH!!!  )
+    (@)   ( ==  w  == )              '--------------'
+     \\    )   'O'   (
+      \\.-'\_________/'-.
+       \/   \  \ /  /    \
+            |   V   |     `-.______________
+       ~~=#=|##[X]##|          ____________(@)
+       ~~=#=|  |     \_______________________________   \ | /
+            |  |\____________________________________) -- * --
+            |  |                                        / | \
+            |  |
+           _|  |_
+          (______)
+```
+
 ## Credits
 
 Cat artwork was sourced from the wonderful collection at
